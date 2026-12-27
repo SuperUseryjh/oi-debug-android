@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "OI Debug Mobile",
+    "slug": "oi-debug-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "app.oidebug.mobile",
+      "usesCleartextTraffic": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#111827"
+      }
+    }
+  }
+}
